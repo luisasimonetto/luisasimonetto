@@ -2,8 +2,8 @@
 
 **QA Engineer | Automação de testes de interface, API e performance**
 
-Vim do Direito para a qualidade de software. Há 3 anos testo sistemas da área da saúde, do teste exploratório à automação.
-
+Vim do Direito para a qualidade de software. 
+Há 3 anos testo sistemas da área da saúde, do teste exploratório à automação.
 Hoje também construo ferramentas internas para automatizar processos do time.
 
 ## O que eu uso
