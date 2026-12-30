@@ -1,10 +1,5 @@
-<div align="center">
 
 <h1>Oi, eu sou a Luisa 👋</h1>
-
-<h3>QA Engineer | Automação de testes de interface, API e performance</h3>
-
-</div>
 
 ---
 
