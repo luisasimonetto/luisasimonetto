@@ -4,11 +4,6 @@
 
 <h3>QA Engineer | Automação de testes de interface, API e performance</h3>
 
-<p><i>Do Direito para a qualidade de software: leio com atenção, questiono e só afirmo com prova.</i></p>
-
-<a href="https://www.linkedin.com/in/luisasimonetto"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-<a href="mailto:luisasimonetto1@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-
 </div>
 
 ---
